@@ -7,8 +7,9 @@
 One thick slice of white bread, four ordinary pantry ingredients, three
 minutes. Salted butter melts into hot, golden toast; honey drizzles over it
 in glossy ribbons; a pinch of chilli flakes brings a slow, warm burn and
-flaky sea salt adds the crunch. Buttery, sweet, salty, with heat blooming
-after the bite — midnight comfort on one slice, for make.fun's
+flaky sea salt adds the crunch. Shattering crisp outside, buttery and sweet
+with heat blooming after the bite — midnight comfort on one slice, for
+make.fun's
 ["The Midnight Toast Recipe Contest"](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 ($2 winner-takes-all).
 

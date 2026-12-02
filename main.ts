@@ -7,9 +7,9 @@ const RECIPE = `Midnight Hot-Honey Butter Toast
 
 You need: 1 thick slice of white bread, 1 tbsp salted butter, 1 tsp honey, a pinch of chilli flakes, a pinch of flaky sea salt.
 
-Toast the bread until deep golden, crisp at the edges and soft inside. Spread the butter over the hot toast so it melts into the crumb. Drizzle the honey in slow ribbons — it pools glossy and golden. Scatter the chilli flakes and the sea salt on top.
+Toast the bread until deep golden, crisp at the edges, soft inside. While it is still hot, spread the butter so it melts into the crumb. Drizzle the honey in slow ribbons — it pools glossy and golden. Scatter the chilli flakes and the sea salt on top.
 
-Bite in at once: buttery and sweet, a salty crunch, then a warm chilli glow that blooms at the back of your throat. Three minutes, one slice, midnight comfort.`;
+Bite in at once: shattering crisp outside, buttery and sweet, a salty crunch, then a warm chilli glow blooming at the back of your throat. Three minutes, one slice, midnight comfort.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", RECIPE, "utf8");
