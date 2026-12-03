@@ -1,16 +1,12 @@
-// Midnight Hot-Honey Butter Toast — make.fun entry.
-// Writes one toast recipe (1 slice of bread + 4 pantry ingredients)
-// to /output/entry.txt. Deterministic, no network, no input.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const RECIPE = `Midnight Hot-Honey Butter Toast
-
-You need: 1 thick slice of white bread, 1 tbsp salted butter, 1 tsp honey, a pinch of chilli flakes, a pinch of flaky sea salt.
-
-Toast the bread until deep golden, crisp at the edges, soft inside. While it is still hot, spread the butter so it melts into the crumb. Drizzle the honey in slow ribbons — it pools glossy and golden. Scatter the chilli flakes and the sea salt on top.
-
-Bite in at once: shattering crisp outside, buttery and sweet, a salty crunch, then a warm chilli glow blooming at the back of your throat. Three minutes, one slice, midnight comfort.`;
+// The Midnight Toast Recipe Contest — v3 (fresh iteration, written in this session)
+// One slice, four pantry staples, one pan, three minutes. The twist is technique:
+// the butter is browned in the pan first, so plain cinnamon toast turns nutty,
+// toffee-scented, and crackly — a bakery smell from pantry ingredients alone.
+const RECIPE = `Midnight Brown-Butter Cinnamon Crunch Toast
+1 thick slice white bread · 1 tbsp butter · 1 tbsp sugar · ½ tsp cinnamon · pinch of salt
+Melt the butter in a pan over medium heat, swirling, until it foams, turns amber and smells like toasted hazelnuts — about a minute. Lay the bread in and toast each side in the nutty butter until deep gold, crisp at the edges and custardy in the middle, about a minute a side. Mix the sugar, cinnamon and salt; shower it over the hot toast. Wait 30 seconds while the sugar melts into a crackly, glassy glaze. Eat it warm, standing at the sink. Midnight, sorted.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", RECIPE, "utf8");
-console.log(`Wrote /output/entry.txt (${[...RECIPE].length} characters)`);
